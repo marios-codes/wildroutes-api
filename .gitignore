@@ -10,3 +10,8 @@ logs/
 .vscode/
 
 .DS_Store
+
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
